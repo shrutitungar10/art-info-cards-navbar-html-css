@@ -1,0 +1,103 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #94dbee;
+  color: #333;
+  justify-content: center;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #111;
+  color: #fff;
+}
+
+.nav-links li {
+  display: inline-block;
+  margin-left: 20px;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.brand-main {
+  font-size: 24px;
+  font-weight: bold;
+}
+.brand-sub {
+  font-size: 24px;
+  color: #ffcc00;
+}
+
+.art-section {
+  padding: 50px 40px;
+  text-align: center;
+}
+
+.section-title {
+  margin-bottom: 25px;
+  font-size: 28px;
+  font-weight: bold;
+  text-align: center;
+  justify-content: center;
+}
+
+
+.sub-navbar ul {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+.sub-navbar li {
+  margin: 0 15px;
+}
+.sub-navbar a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+.cards-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  height: 300px;
+}
+
+.card {
+  width: 300px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-bottom: 4px solid #eee;
+}
+
+
+.card-content {
+  padding: 12px;
+}
+
+.card-content p {
+  margin: 6px 0;
+  font-size: 14px;
+  line-height: 1.4;
+}
